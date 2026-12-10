@@ -5,7 +5,7 @@ PaySplit is a fintech frontend application designed to help users organise their
 ## Live Demo
 
 - **Live Application:** https://paysplit-five.vercel.app/
-- **Demo Video:** 
+- **Demo Video:** https://drive.google.com/file/d/10wKigJkwblneRe-CpP0WHyFPuWcDvH16/view?usp=drivesdk
 - **GitHub Repository:** https://github.com/IAmFatdan/paysplit
 
 ## Features
